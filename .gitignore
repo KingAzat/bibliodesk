@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Local secrets & database config
+.env
+.env.local
+config.local.json
+bibliodesk/config.local.json
+
+# Runtime artifacts & generated exports
+logs/
+*.log
+exports/
+bibliodesk/logs/
+bibliodesk/exports/
+bibliodesk/assets/avatars/user_*
+
+# OS
+.DS_Store
+Thumbs.db

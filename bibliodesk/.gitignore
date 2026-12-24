@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.env.local
+config.local.json
+logs/
+*.log
+exports/
+assets/avatars/user_*
+.pytest_cache/
